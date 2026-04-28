@@ -1,0 +1,118 @@
+2026-04-25T14:23:45.123Z INFO [main] DatabricksRuntime - Starting Databricks Runtime 13.3.x
+2026-04-25T14:23:45.456Z INFO [main] SparkContext - Running Spark version 3.4.1
+2026-04-25T14:23:46.789Z INFO [main] MemoryStore - Memory store started with 16.0 GB capacity
+2026-04-25T14:23:47.012Z INFO [main] BlockManager - BlockManager started on driver
+2026-04-25T14:24:00.000Z INFO [main] DatabricksNotebookExecutor - Running notebook /Repos/team/etl/daily_aggregation.py
+2026-04-25T14:24:00.123Z INFO [main] CommandExecutor - Executing command cmd_4582910
+2026-04-25T14:24:01.234Z INFO [dag-scheduler] DAGScheduler - Registering RDD 1 from DataFrame
+2026-04-25T14:24:05.567Z INFO [dag-scheduler] DAGScheduler - Submitting stage 0 with 20 tasks
+2026-04-25T14:24:10.890Z INFO [task-set-manager] TaskSetManager - Starting task 0.0 in stage 0
+2026-04-25T14:24:15.123Z INFO [gc] GC pause (G1 Young Generation) 12ms
+2026-04-25T14:24:20.456Z INFO [task-set-manager] TaskSetManager - Finished task 0.0 in stage 0
+2026-04-25T14:25:00.789Z INFO [gc] GC pause (G1 Young Generation) 15ms
+2026-04-25T14:26:30.012Z INFO [dag-scheduler] DAGScheduler - Stage 0 completed successfully
+2026-04-25T14:26:30.345Z INFO [dag-scheduler] DAGScheduler - Submitting stage 1 with 50 tasks (groupBy operation)
+2026-04-25T14:26:35.678Z INFO [task-set-manager] TaskSetManager - Starting task 0.1 in stage 1
+2026-04-25T14:27:00.901Z INFO [gc] GC pause (G1 Young Generation) 45ms
+2026-04-25T14:27:30.234Z INFO [gc] GC pause (G1 Young Generation) 78ms
+2026-04-25T14:28:00.567Z WARN [gc] GC pause (G1 Old Generation) 2345ms
+2026-04-25T14:28:00.890Z WARN [gc] Heap usage: used=14523456789, committed=15032385536, max=16106127360
+2026-04-25T14:28:01.123Z WARN [gc] Free memory before GC: 1234567890
+2026-04-25T14:28:01.456Z INFO [gc] Free memory after GC: 5678901234
+2026-04-25T14:28:05.789Z INFO [task-set-manager] TaskSetManager - Finished task 10.1 in stage 1
+2026-04-25T14:29:00.012Z WARN [gc] GC pause (G1 Young Generation) 156ms
+2026-04-25T14:30:00.345Z ERROR [gc] GC pause (G1 Old Generation) 8234ms - Concurrent Mode Failure
+2026-04-25T14:30:00.678Z ERROR [gc] Heap usage: used=15876543210, committed=16032385536, max=16106127360
+2026-04-25T14:30:01.012Z ERROR [gc] Allocation Failure - unable to allocate 134217728 bytes in old generation
+2026-04-25T14:30:05.345Z WARN [spark] Driver is up but is not responsive, likely due to GC
+2026-04-25T14:30:08.678Z INFO [gc] Free memory before GC: 234567890
+2026-04-25T14:30:12.901Z INFO [gc] Free memory after GC: 8901234567
+2026-04-25T14:30:15.234Z INFO [task-set-manager] TaskSetManager - Resuming task execution
+2026-04-25T14:31:00.567Z INFO [gc] GC pause (G1 Young Generation) 23ms
+2026-04-25T14:32:00.890Z INFO [dag-scheduler] DAGScheduler - Stage 1 completed successfully
+2026-04-25T14:32:01.123Z INFO [dag-scheduler] DAGScheduler - Submitting stage 2 with 100 tasks
+2026-04-25T14:32:30.456Z INFO [gc] GC pause (G1 Young Generation) 34ms
+2026-04-25T14:33:00.789Z INFO [task-set-manager] TaskSetManager - Finished task 50.2 in stage 2
+2026-04-25T14:34:00.012Z WARN [gc] GC pause (G1 Young Generation) 189ms
+2026-04-25T14:35:00.345Z WARN [gc] GC pause (G1 Old Generation) 3456ms
+2026-04-25T14:35:00.678Z WARN [gc] Trigger: System.gc() called from application code
+2026-04-25T14:35:05.901Z INFO [gc] Heap usage: used=8765432109, committed=14032385536, max=16106127360
+2026-04-25T14:36:00.234Z INFO [dag-scheduler] DAGScheduler - Stage 2 completed successfully
+2026-04-25T14:36:00.567Z INFO [main] DatabricksNotebookExecutor - Notebook execution completed successfully
+2026-04-25T15:00:00.000Z INFO [main] DatabricksNotebookExecutor - Running notebook /Repos/team/ml/feature_engineering.py
+2026-04-25T15:00:00.123Z INFO [main] CommandExecutor - Executing command cmd_7823456
+2026-04-25T15:00:05.456Z INFO [dag-scheduler] DAGScheduler - Submitting stage 3 with 200 tasks (large join operation)
+2026-04-25T15:00:30.789Z INFO [gc] GC pause (G1 Young Generation) 67ms
+2026-04-25T15:01:00.012Z INFO [gc] GC pause (G1 Young Generation) 89ms
+2026-04-25T15:01:30.345Z WARN [gc] GC pause (G1 Young Generation) 234ms
+2026-04-25T15:02:00.678Z WARN [gc] GC pause (G1 Old Generation) 5678ms
+2026-04-25T15:02:01.012Z WARN [gc] Heap usage: used=15234567890, committed=15832385536, max=16106127360
+2026-04-25T15:02:05.345Z INFO [gc] Free memory before GC: 567890123
+2026-04-25T15:02:10.678Z INFO [gc] Free memory after GC: 7890123456
+2026-04-25T15:02:15.901Z WARN [spark] BlockManager stopped - driver unresponsive
+2026-04-25T15:02:20.234Z ERROR [executor] ExecutorLost - executor 1 lost due to driver heartbeat timeout
+2026-04-25T15:02:25.567Z ERROR [gc] GC pause (G1 Old Generation) 12345ms - StopTheWorld
+2026-04-25T15:02:30.890Z ERROR [gc] Memory pool exhausted: old generation
+2026-04-25T15:02:35.123Z INFO [gc] Free memory before GC: 123456789
+2026-04-25T15:02:40.456Z INFO [gc] Free memory after GC: 9012345678
+2026-04-25T15:02:45.789Z INFO [spark] Driver heartbeat resumed
+2026-04-25T15:03:00.012Z INFO [task-set-manager] TaskSetManager - Rescheduling failed tasks
+2026-04-25T15:03:30.345Z INFO [gc] GC pause (G1 Young Generation) 45ms
+2026-04-25T15:04:00.678Z INFO [dag-scheduler] DAGScheduler - Retrying stage 3
+2026-04-25T15:04:30.901Z INFO [gc] GC pause (G1 Young Generation) 56ms
+2026-04-25T15:05:00.234Z INFO [task-set-manager] TaskSetManager - Finished task 100.3 in stage 3
+2026-04-25T15:06:00.567Z INFO [dag-scheduler] DAGScheduler - Stage 3 completed successfully
+2026-04-25T15:06:00.890Z INFO [main] DatabricksNotebookExecutor - Notebook execution completed with warnings
+2026-04-26T09:00:00.000Z INFO [main] DatabricksNotebookExecutor - Running notebook /Repos/team/etl/customer_analytics.py
+2026-04-26T09:00:00.123Z INFO [main] CommandExecutor - Executing command cmd_9012345
+2026-04-26T09:00:05.456Z INFO [dag-scheduler] DAGScheduler - Submitting stage 4 with 80 tasks
+2026-04-26T09:00:30.789Z INFO [gc] GC pause (G1 Young Generation) 34ms
+2026-04-26T09:01:00.012Z INFO [gc] GC pause (G1 Young Generation) 45ms
+2026-04-26T09:02:00.345Z WARN [gc] GC pause (G1 Old Generation) 4567ms
+2026-04-26T09:02:00.678Z WARN [gc] Heap usage: used=14567890123, committed=15232385536, max=16106127360
+2026-04-26T09:02:05.901Z INFO [gc] Free memory before GC: 456789012
+2026-04-26T09:02:10.234Z INFO [gc] Free memory after GC: 6789012345
+2026-04-26T09:03:00.567Z INFO [dag-scheduler] DAGScheduler - Stage 4 completed successfully
+2026-04-26T09:03:00.890Z INFO [dag-scheduler] DAGScheduler - Submitting stage 5 with 150 tasks (toPandas operation)
+2026-04-26T09:03:30.123Z INFO [gc] GC pause (G1 Young Generation) 78ms
+2026-04-26T09:04:00.456Z WARN [gc] GC pause (G1 Young Generation) 167ms
+2026-04-26T09:04:30.789Z WARN [gc] GC pause (G1 Old Generation) 6789ms
+2026-04-26T09:04:31.012Z WARN [gc] Allocation Failure - collecting data for toPandas()
+2026-04-26T09:04:35.345Z INFO [gc] Heap usage: used=15678901234, committed=15932385536, max=16106127360
+2026-04-26T09:04:40.678Z INFO [gc] Free memory before GC: 234567890
+2026-04-26T09:04:45.901Z INFO [gc] Free memory after GC: 8901234567
+2026-04-26T09:05:00.234Z WARN [spark] Driver is up but is not responsive, likely due to GC
+2026-04-26T09:05:05.567Z INFO [task-set-manager] TaskSetManager - Task execution delayed due to GC
+2026-04-26T09:05:30.890Z INFO [dag-scheduler] DAGScheduler - Stage 5 completed successfully
+2026-04-26T09:05:31.123Z INFO [main] DatabricksNotebookExecutor - Notebook execution completed
+2026-04-27T10:00:00.000Z INFO [main] DatabricksNotebookExecutor - Running notebook /Repos/team/etl/daily_aggregation.py
+2026-04-27T10:00:00.123Z INFO [main] CommandExecutor - Executing command cmd_1234567
+2026-04-27T10:00:05.456Z INFO [dag-scheduler] DAGScheduler - Submitting stage 6 with 100 tasks
+2026-04-27T10:00:30.789Z INFO [gc] GC pause (G1 Young Generation) 23ms
+2026-04-27T10:01:00.012Z INFO [gc] GC pause (G1 Young Generation) 34ms
+2026-04-27T10:02:00.345Z WARN [gc] GC pause (G1 Young Generation) 145ms
+2026-04-27T10:03:00.678Z WARN [gc] GC pause (G1 Old Generation) 7890ms
+2026-04-27T10:03:01.012Z WARN [gc] Heap usage: used=15012345678, committed=15632385536, max=16106127360
+2026-04-27T10:03:05.345Z INFO [gc] Free memory before GC: 345678901
+2026-04-27T10:03:10.678Z INFO [gc] Free memory after GC: 7890123456
+2026-04-27T10:03:15.901Z WARN [spark] Driver heartbeat timeout - 5000ms since last response
+2026-04-27T10:03:20.234Z ERROR [gc] GC pause (G1 Old Generation) 15678ms - Concurrent Mode Failure
+2026-04-27T10:03:25.567Z ERROR [gc] Memory pool exhausted: old generation
+2026-04-27T10:03:30.890Z ERROR [executor] ExecutorLost - executor 2 lost
+2026-04-27T10:03:35.123Z ERROR [executor] ExecutorLost - executor 3 lost
+2026-04-27T10:03:40.456Z INFO [gc] Free memory before GC: 123456789
+2026-04-27T10:03:45.789Z INFO [gc] Free memory after GC: 9876543210
+2026-04-27T10:03:50.012Z INFO [spark] Driver heartbeat resumed
+2026-04-27T10:04:00.345Z INFO [task-set-manager] TaskSetManager - Rescheduling failed tasks
+2026-04-27T10:04:30.678Z INFO [dag-scheduler] DAGScheduler - Retrying stage 6
+2026-04-27T10:05:00.901Z INFO [gc] GC pause (G1 Young Generation) 56ms
+2026-04-27T10:05:30.234Z INFO [dag-scheduler] DAGScheduler - Stage 6 completed successfully
+2026-04-27T10:05:30.567Z INFO [dag-scheduler] DAGScheduler - Submitting stage 7 with 50 tasks (collect operation)
+2026-04-27T10:06:00.890Z INFO [gc] GC pause (G1 Young Generation) 67ms
+2026-04-27T10:06:30.123Z WARN [gc] GC pause (G1 Old Generation) 18234ms - collecting DataFrame to driver
+2026-04-27T10:06:35.456Z WARN [gc] Heap usage: used=15890123456, committed=16032385536, max=16106127360
+2026-04-27T10:06:40.789Z INFO [gc] Free memory before GC: 123456789
+2026-04-27T10:06:45.012Z INFO [gc] Free memory after GC: 8765432109
+2026-04-27T10:06:50.345Z WARN [spark] Driver is up but is not responsive, likely due to GC
+2026-04-27T10:06:55.678Z INFO [main] CommandExecutor - Command cmd_1234567 completed with collect() result: 5000000 rows
+2026-04-27T10:07:00.901Z INFO [main] DatabricksNotebookExecutor - Notebook execution completed with warnings
